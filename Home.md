@@ -1,0 +1,1 @@
+The Avalon Reputation wiki is relatively small, as there isn't too much to explain that the default config doesn't already cover. Nevertheless, you can find a list of existing sources you can use for your configured factions. Check the side-bar for more info!
