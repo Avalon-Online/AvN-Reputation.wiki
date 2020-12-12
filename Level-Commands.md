@@ -15,6 +15,8 @@ Withing a faction's configuration, all you need to do is add a "Commands" sectio
 
 In this example, when a player reaches reputation level 5 with this faction, a text message will appear saying the player reached reputation level 5 with the example faction. It will also give the player one diamond. If the player reaches reputation level, they will be given a netherstar.
 
+By default, commands are run as the console, however if you want a command to be run by the player who just leveled up, simply add `!asPlayer` to the start of it. For example, `!asPlayer reputation` will make the player run `/reputation` automatically and display their reputation info.
+
 ## Placeholders
 The commands support basic placeholders provided by Avalon Reputation, however if PlaceholderAPI is present on the server, any PlaceholderAPI placeholder is also functional within the commands.
 
