@@ -1,0 +1,47 @@
+# Default Avalon Reputation Config
+When Avalon Reputation is first installed on your server, it will automatically generate a default config containing comments and information about what each value means. However, just in case, it is also provided here.
+
+## config.yml
+```YAML
+Database:
+  Enabled: false
+  Host: localhost
+  Port: 3306
+  Database: AvN_Reputation
+  Username: root
+  Password: changeMe!
+
+ReputationFactions:
+  # The name of a reputation faction.
+  Example:
+    # The maximum reputation level a player can get with this faction.
+    MaxLevel: 20
+    # The minimum amount of reputation required to level up the first time.
+    FirstLevelCost: 25
+    # The maximum amount of reputation required to level up the last time.
+    LastLevelCost: 5000
+    # A curve that manipulates how steeply or inversely the reputation cost for each level increases.
+    RepCurve: -0.65
+    # A list of reputation sources that manipulate how the player gains or loses reputation with this faction.
+    # Visit https://github.com/destradious/AvN-Reputation/wiki/Reputation-Sources-&-Triggers for available sources.
+    Sources:
+      - KILL_ENDERMAN:5
+      - KILL_MONSTER:1
+      - BREAK_SPAWNER:100
+      - CRAFT_DIAMOND_SWORD:15
+    # Commands to execute when a player reaches a specific reputation level.
+    Commands:
+      # The commands that will fire when a player reaches this level. Use <player> for the player's display name.
+      5:
+        - "minecraft:say <player> reached reputation level 5 with Example!"
+        - "minecraft:give <player> diamond"
+      10:
+        - "minecraft:give <player> netherstar"
+  AnotherExample:
+    MaxLevel: 15
+    FirstLevelCost: 25
+    LastLevelCost: 5000
+    RepCurve: -0.65
+    Sources:
+      - KILL_MONSTER:2
+```
